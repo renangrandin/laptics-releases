@@ -1,12 +1,12 @@
 {
-  "version": "0.5.15",
-  "url": "https://github.com/renangrandin/laptics-releases/releases/download/v0.5.15/LapticsCapture_v0.5.15.exe",
-  "download_url": "https://github.com/renangrandin/laptics-releases/releases/download/v0.5.15/LapticsCapture_v0.5.15.exe",
-  "updater_url": "https://github.com/renangrandin/laptics-releases/releases/download/v0.5.15/LapticsUpdater_v0.5.15.exe",
-  "apply_url": "https://github.com/renangrandin/laptics-releases/releases/download/v0.5.15/LapticsApply_v0.5.15.exe",
-  "sha256": "64f965396010cdd8b44972dcef977ebf1fb71dad11a4f92558211994bf4e6d47",
-  "updater_sha256": "9860b3ee1a76848446f90ab9e4c14fd9980e6c5ccc34057087c5614ae9e9b0f3",
-  "apply_sha256": "44d01a4fd527dd8aecf5f998e592750052989655f144966b54ab6baaf6ee8231",
-  "notes": "iRacing: in offline sessions (testing, solo practice or AI races), Capture no longer replaces the iRating and license on your pilot page with the values iRacing reports in those sessions (1 / R 0.01). Your correct iRating and license return on your next online session.",
-  "notas": "iRacing: em sessões offline (teste, treino sozinho ou corrida contra IA), o Capture não troca mais o iRating e a licença da sua página de piloto pelos valores que o iRacing manda nessas sessões (1 / R 0.01). Seu iRating e sua licença corretos voltam na próxima sessão online."
+  "version": "0.5.16",
+  "url": "https://github.com/renangrandin/laptics-releases/releases/download/v0.5.16/LapticsCapture_v0.5.16.exe",
+  "download_url": "https://github.com/renangrandin/laptics-releases/releases/download/v0.5.16/LapticsCapture_v0.5.16.exe",
+  "updater_url": "https://github.com/renangrandin/laptics-releases/releases/download/v0.5.16/LapticsUpdater_v0.5.16.exe",
+  "apply_url": "https://github.com/renangrandin/laptics-releases/releases/download/v0.5.16/LapticsApply_v0.5.16.exe",
+  "sha256": "7d0a45ab266c9cc4b099c2ca1e2ed36fb62fd66c76057b618fa781de8e349dde",
+  "updater_sha256": "54f8a99e41cc33c09824d105965f601d0f7ce204ffcaad5eef3a2e62fc7a67af",
+  "apply_sha256": "7a858bff21480384baa21dc06437522309299c709f6c46cc9cf64dbcf31122c8",
+  "notes": "iRacing (online): your ideal reference can carry over from practice to qualifying and the race, even when iRacing moves you to another server between them, as long as Capture stays open, the track and car are the same, the switch happens within about 15 minutes and the track doesn't change between dry and wet. Parade laps, laps under full-course yellow and out laps no longer contribute to it, and the Spotter no longer counts braking points taken from them. Tools: when iRacing, ACC or AC with CSP is set to exclusive fullscreen and a tool that shows on screen is on (Radar, Pedals, Racing line or the Spotter text), the Tools tab now shows a warning at the top with the game's name and the Check games button. In exclusive fullscreen the tools don't show on top of the game. The warning goes away when you fix the game through Check games, turn the tool off or turn on second screen mode.",
+  "notas": "iRacing (online): a referência ideal pode continuar do treino para a classificação e a corrida, inclusive quando o iRacing troca de servidor entre elas, desde que o Capture fique aberto, a pista e o carro sejam os mesmos, a troca aconteça em até uns 15 minutos e a pista não mude entre seca e molhada. Voltas de apresentação, sob bandeira amarela geral ou saindo do box não entram mais nela, e o Spotter deixa de contar freadas tiradas delas. Ferramentas: quando o iRacing, o ACC ou o AC com o CSP está em tela cheia exclusiva e uma ferramenta que aparece na tela está ligada (Radar, Pedais, Traçado ou o texto do Spotter), a aba Ferramentas agora mostra um aviso no topo com o nome do jogo e o botão Verificar jogos. Em tela cheia exclusiva as ferramentas não aparecem por cima do jogo. O aviso some quando você ajusta o jogo pelo Verificar jogos, desliga a ferramenta ou liga o modo segunda tela."
 }
