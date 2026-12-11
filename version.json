@@ -1,12 +1,12 @@
 {
-  "version": "0.5.18",
-  "url": "https://github.com/renangrandin/laptics-releases/releases/download/v0.5.18/LapticsCapture_v0.5.18.exe",
-  "download_url": "https://github.com/renangrandin/laptics-releases/releases/download/v0.5.18/LapticsCapture_v0.5.18.exe",
-  "updater_url": "https://github.com/renangrandin/laptics-releases/releases/download/v0.5.18/LapticsUpdater_v0.5.18.exe",
-  "apply_url": "https://github.com/renangrandin/laptics-releases/releases/download/v0.5.18/LapticsApply_v0.5.18.exe",
-  "sha256": "c0e29c4d3ff2c02a78193fd4dddd39af645a704413e1e4867d14e4554e25f5be",
-  "updater_sha256": "e5087ee0db6da3cf7aef1fa1f83775f5ed5959c118a0fca2177ac116d2e4f0c8",
-  "apply_sha256": "096c981bdd31896e08f1b9558001f92d69868d4ddfe31f593de60672a5cf03fe",
-  "notes": "Pedals tool: with Corner minimums on (Tools → Pedals → Show on the overlay: Corner minimums), the color key that shows with the mouse moving over the overlay gets a CORNER MIN. section under DELTA, with a sample of each corner number: your minimum (blue), the difference to the reference (+2 green, −2 red) and the reference's minimum ahead (dimmed blue, with its tick). Without Gear, the section sits under DELTA in a single column; without Delta, it takes the right column, next to GEAR; without Gear and without Delta there is still no key. When the key with CORNER MIN. does not fit (Delta and Corner minimums plus only Pedals, Speed or both), the key from before shows, without it. The Pedals help text now speaks of the color key as a whole.",
-  "notas": "Pedais: com a Mínima nas curvas ligada (Ferramentas → Pedais → Mostrar no overlay: Mínima nas curvas), a legenda das cores que aparece com o mouse mexendo sobre o overlay ganha a seção MÍNIMA, embaixo de DELTA, com uma amostra de cada número das curvas: a sua mínima (azul), a diferença para a referência (+2 verde, −2 vermelho) e a mínima da referência adiante (azul apagado, com o risco). Sem a Marcha, a seção fica embaixo de DELTA numa coluna só; sem o Delta, ela ocupa a coluna da direita, ao lado de MARCHA; sem Marcha e sem Delta continua sem legenda. Quando a legenda com a MÍNIMA não cabe (Delta e Mínima nas curvas e, além deles, só Pedais, Velocidade ou os dois), aparece a de antes, sem ela. O texto de ajuda dos Pedais passa a falar da legenda das cores como um todo."
+  "version": "0.5.19",
+  "url": "https://github.com/renangrandin/laptics-releases/releases/download/v0.5.19/LapticsCapture_v0.5.19.exe",
+  "download_url": "https://github.com/renangrandin/laptics-releases/releases/download/v0.5.19/LapticsCapture_v0.5.19.exe",
+  "updater_url": "https://github.com/renangrandin/laptics-releases/releases/download/v0.5.19/LapticsUpdater_v0.5.19.exe",
+  "apply_url": "https://github.com/renangrandin/laptics-releases/releases/download/v0.5.19/LapticsApply_v0.5.19.exe",
+  "sha256": "a8a59a9a3a9e92261b73a9a8f392ed0c5225371e85bdaf52f954c533ff0fb7c9",
+  "updater_sha256": "8fb9565d41fe67354ad76c4c72145644338fcc6ec1d76ba91acb8e38870df8c2",
+  "apply_sha256": "5c76e82b836199cc276457909e5dcc5e4aa89188a57ce8612b1f010418669ab4",
+  "notes": "Pedals tool, in iRacing: on a track with a lap under 60 s, the Δ no longer shows +58 s just after the start/finish line. In the first meters of each lap iRacing still sends the previous lap's time; until that time drops to the new lap's time, the header shows no Δ. The Delta strip (Tools → Pedals → Show on the overlay: Delta) also stays uncolored in that stretch. Other games: no change.",
+  "notas": "Pedais, no iRacing: em pista de volta abaixo de 60 s, o Δ não mostra mais +58 s logo depois da linha de chegada. Nos primeiros metros de cada volta o iRacing ainda envia o tempo da volta anterior; até esse tempo cair para o da volta nova, o cabeçalho fica sem o Δ. A fita do Delta (Ferramentas → Pedais → Mostrar no overlay: Delta) também fica sem cor nesse trecho. Nos outros jogos, nada muda."
 }
