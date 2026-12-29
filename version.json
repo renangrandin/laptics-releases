@@ -1,12 +1,12 @@
 {
-  "version": "0.5.21",
-  "url": "https://github.com/renangrandin/laptics-releases/releases/download/v0.5.21/LapticsCapture_v0.5.21.exe",
-  "download_url": "https://github.com/renangrandin/laptics-releases/releases/download/v0.5.21/LapticsCapture_v0.5.21.exe",
-  "updater_url": "https://github.com/renangrandin/laptics-releases/releases/download/v0.5.21/LapticsUpdater_v0.5.21.exe",
-  "apply_url": "https://github.com/renangrandin/laptics-releases/releases/download/v0.5.21/LapticsApply_v0.5.21.exe",
-  "sha256": "a779a3defee74a53931f61b6654cfb67552634f89211d35979b3dc374a6c8297",
-  "updater_sha256": "6634c16a3ab1fe6da301d8322fffe26f8c29dad97d1eaea5fab603d2914d07f1",
-  "apply_sha256": "966544db308b757506c903e9de7614f1f122336c84661b05a4ae2351c8abf337",
-  "notes": "Pending laps stay on your PC if a driving session cannot be found. Capture lets you know and keeps recording other sessions. Uploads resume when the session becomes available again.",
-  "notas": "Se uma sessão de pista não for encontrada, o Capture avisa e mantém as voltas pendentes no PC. As demais sessões continuam sendo gravadas. O envio é retomado quando a sessão volta a ficar disponível."
+  "version": "0.5.22",
+  "url": "https://github.com/renangrandin/laptics-releases/releases/download/v0.5.22/LapticsCapture_v0.5.22.exe",
+  "download_url": "https://github.com/renangrandin/laptics-releases/releases/download/v0.5.22/LapticsCapture_v0.5.22.exe",
+  "updater_url": "https://github.com/renangrandin/laptics-releases/releases/download/v0.5.22/LapticsUpdater_v0.5.22.exe",
+  "apply_url": "https://github.com/renangrandin/laptics-releases/releases/download/v0.5.22/LapticsApply_v0.5.22.exe",
+  "sha256": "be5a6fa58037955adf02daf31143631b3a48a79556c698a037751bf6ad7c649e",
+  "updater_sha256": "691d967e2b8661a5890e4d81f8661ecf59b38cf548c864f1ada391d2d6cd61ac",
+  "apply_sha256": "e2724e7e15df2aff63091e8831bb3111682a3bd2dbd3c9f652d31b75bb10f30a",
+  "notes": "Check pending laps in the profile menu. You can export a diagnostic report and confirm eligible recoveries after review. Capture keeps a local backup of confirmed laps.",
+  "notas": "Consulte as voltas pendentes no menu do perfil. Você pode exportar um diagnóstico e confirmar a recuperação das voltas aprovadas após revisão. O Capture mantém uma cópia local das voltas recuperadas."
 }
